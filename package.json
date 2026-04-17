@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-todo-app",
+  "version": "1.0.0",
+  "description": "A basic Node.js backend with Express and EJS frontend for todos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.22.1"
+  }
+}
